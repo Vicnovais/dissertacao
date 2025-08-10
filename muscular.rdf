@@ -1,0 +1,2410 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/"
+ xmlns:vcard="http://nwalsh.com/rdf/vCard#">
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/abs/pii/S1388245702000573">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1388-2457"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wolpaw</foaf:surname>
+                        <foaf:givenName>Jonathan R</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Birbaumer</foaf:surname>
+                        <foaf:givenName>Niels</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>McFarland</foaf:surname>
+                        <foaf:givenName>Dennis J</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pfurtscheller</foaf:surname>
+                        <foaf:givenName>Gert</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vaughan</foaf:surname>
+                        <foaf:givenName>Theresa M</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_3"/>
+        <dc:subject>EEG</dc:subject>
+        <dc:subject>metricas</dc:subject>
+        <dc:subject>mu rythm</dc:subject>
+        <dc:subject>limitacoes</dc:subject>
+        <dc:subject>emg</dc:subject>
+        <dc:subject>eog</dc:subject>
+        <dc:subject>online</dc:subject>
+        <dc:subject>offline</dc:subject>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Brain–computer interfaces for communication and control</dc:title>
+        <dcterms:abstract>For many years people have speculated that electroencephalographic activity or other electrophysiological measures of brain function might provide a new non-muscular channel for sending messages and commands to the external world – a brain–computer interface (BCI). Over the past 15 years, productive BCI research programs have arisen. Encouraged by new understanding of brain function, by the advent of powerful low-cost computer equipment, and by growing recognition of the needs and potentials of people with disabilities, these programs concentrate on developing new augmentative communication and control technology for those with severe neuromuscular disorders, such as amyotrophic lateral sclerosis, brainstem stroke, and spinal cord injury. The immediate goal is to provide these users, who may be completely paralyzed, or ‘locked in’, with basic communication capabilities so that they can express their wishes to caregivers or even operate word processing programs or neuroprostheses. Present-day BCIs determine the intent of the user from a variety of different electrophysiological signals. These signals include slow cortical potentials, P300 potentials, and mu or beta rhythms recorded from the scalp, and cortical neuronal activity recorded by implanted electrodes. They are translated in real-time into commands that operate a computer display or other device. Successful operation requires that the user encode commands in these signals and that the BCI derive the commands from the signals. Thus, the user and the BCI system need to adapt to each other both initially and continually so as to ensure stable performance. Current BCIs have maximum information transfer rates up to 10–25 bits/min. This limited capacity can be valuable for people whose severe disabilities prevent them from using conventional augmentative communication methods. At the same time, many possible applications of BCI technology, such as neuroprosthesis control, may require higher information transfer rates. Future progress will depend on: recognition that BCI research and development is an interdisciplinary problem, involving neurobiology, psychology, engineering, mathematics, and computer science; identiﬁcation of those signals, whether evoked potentials, spontaneous rhythms, or neuronal ﬁring rates, that users are best able to control independent of activity in conventional motor output pathways; development of training methods for helping users to gain and maintain that control; delineation of the best algorithms for translating these signals into device commands; attention to the identiﬁcation and elimination of artifacts such as electromyographic and electro-oculographic activity; adoption of precise and objective procedures for evaluating BCI performance; recognition of the need for long-term as well as short-term assessment of BCI performance; identiﬁcation of appropriate BCI applications and appropriate matching of applications and users; and attention to factors that affect user acceptance of augmentative technology, including ease of use, cosmesis, and provision of those communication and control capacities that are most important to the user. Development of BCI technology will also beneﬁt from greater emphasis on peer-reviewed research publications and avoidance of the hyperbolic and often misleading media attention that tends to generate unrealistic expectations in the public and skepticism in other researchers. With adequate recognition and effective engagement of all these issues, BCI systems could eventually provide an important new communication and control option for those with motor disabilities and might also give those without disabilities a supplementary control channel or a control channel useful in special circumstances. q 2002 Elsevier Science Ireland Ltd. All rights reserved.</dcterms:abstract>
+        <dc:date>2002</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/abs/pii/S1388245702000573</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-15</dcterms:dateSubmitted>
+        <bib:pages>767-791</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1388-2457">
+        <prism:volume>113</prism:volume>
+        <dc:title>Clinical Neurophysiology</dc:title>
+        <dc:identifier>DOI 10.1016/S1388-2457(02)00057-3</dc:identifier>
+        <prism:number>6</prism:number>
+        <dc:identifier>ISSN 1388-2457</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_3">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/3/Wolpaw et al. - 2002 - Brain–computer interfaces for communication and co.pdf"/>
+        <dc:title>Wolpaw et al. - 2002 - Brain–computer interfaces for communication and co.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.cs.cmu.edu/~tanja/BCI/BCIreview.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-15 15:00:12</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://pubmed.ncbi.nlm.nih.gov/2461285/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>70</prism:volume>
+                <dc:title>Electroencephalography Clinical Neurophysiology</dc:title>
+                <dc:identifier>DOI 10.1016/0013-4694(88)90149-6</dc:identifier>
+                <prism:number>6</prism:number>
+                <dcterms:alternative>Electroencephalography Clinical. Neurophysiolgy</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Farwell</foaf:surname>
+                        <foaf:givenName>Lawrence</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Donchin</foaf:surname>
+                        <foaf:givenName>E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_18"/>
+        <link:link rdf:resource="#item_19"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Talking off the top of your head: A mental prosthesis utilizing event-related brain potentials</dc:title>
+        <dcterms:abstract>This paper describes the development and testing of a system whereby one can communicate through a computer by using the P300 component of the event-related brain potential (ERP). Such a system may be used as a communication aid by
+individuals who cannot use any motor system for communication (e.g., 'locked-in' patients). The 26 letters of the alphabet, together with several other symbols and commands, are displayed on a computer screen which serves as the keyboard or prosthetic device. The
+subject focuses attention successively on the characters he wishes to communicate. The computer detects the chosen character on-line and in real time. This detection is achieved by repeatedly flashing rows and columns of the matrix. When the dements containing the
+chosen character are flashed, a P300 is elicited, and it is this P300 that is detected by the computer. We report an analysis of the operating characteristics of the system when used with normal volunteers, who took part in 2 experimental sessions. In the first session (the pilot study/training session) subjects attempted to spell a word and convey it to a voice synthesizer for production. In the second session (the analysis of the operating characteristics of the system) subjects were required simply to attend to individual
+letters of a word for a specific number of trials while data were recorded for off-line analysis.
+The analyses suggest that this communication channel can be operated accurately at the rate of 0.20 bits/sec. In other words,
+under the conditions we used, subjects can communicate 12.0 bits, or 2.3 characters, per min.</dcterms:abstract>
+        <dc:date>1988</dc:date>
+        <z:shortTitle>Talking off the top of your head</z:shortTitle>
+        <z:libraryCatalog>ResearchGate</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://pubmed.ncbi.nlm.nih.gov/2461285/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-15</dcterms:dateSubmitted>
+        <bib:pages>510-523</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_18">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/18/Farwell - 1988 - Talking off the top of your head A mental prosthe.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Lawrence-Farwell/publication/220049342_Talking_off_the_top_of_your_head_A_mental_prosthesis_utilizing_event-related_brain_potentials/links/0deec51dca41a8abb2000000/Talking-off-the-top-of-your-head-A-mental-prosthesis-utilizing-event-related-brain-potentials.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-15 15:44:08</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_19">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ResearchGate Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/publication/220049342_Talking_off_the_top_of_your_head_A_mental_prosthesis_utilizing_event-related_brain_potentials</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-15 15:44:08</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825150/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1871-4080"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pan</foaf:surname>
+                        <foaf:givenName>Jiahui</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Li</foaf:surname>
+                        <foaf:givenName>Yuanqing</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gu</foaf:surname>
+                        <foaf:givenName>Zhenghui</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Yu</foaf:surname>
+                        <foaf:givenName>Zhuliang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_38"/>
+        <link:link rdf:resource="#item_37"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>A comparison study of two P300 speller paradigms for brain–computer interface</dc:title>
+        <dcterms:abstract>In this paper, a comparison of two existing P300 spellers is conducted. In the first speller, the visual stimuli of characters are presented in a single character (SC) paradigm and each button corresponding to a character flashes individually in a random order. The second speller is based on a region-based (RB) paradigm. In the first level, all characters are grouped and each button corresponding to a group flashes individually in a random order. Once a group is selected, the characters in it will appear on the flashing buttons of the second level for the selection of desired character. In a spelling experiment involving 12 subjects, higher online accuracy was obtained on the RB paradigm-based P300 speller than the SC paradigm-based P300 speller. Furthermore, we analyzed P300 detection performance, the P300 waveforms and Fisher ratios using the data collected by the two spellers. It was found that the stimuli display paradigm of the RB speller enhances P300 potential and is more suitable for P300 detection.</dcterms:abstract>
+        <dc:date>2013</dc:date>
+        <z:libraryCatalog>PubMed Central</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825150/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-16 03:12:27</dcterms:dateSubmitted>
+        <dc:description>PMID: 24427224
+PMCID: PMC3825150</dc:description>
+        <bib:pages>523-529</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1871-4080">
+        <prism:volume>7</prism:volume>
+        <dc:title>Cognitive Neurodynamics</dc:title>
+        <dc:identifier>DOI 10.1007/s11571-013-9253-1</dc:identifier>
+        <prism:number>6</prism:number>
+        <dcterms:alternative>Cogn Neurodyn</dcterms:alternative>
+        <dc:identifier>ISSN 1871-4080</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_38">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/38/Pan et al. - 2013 - A comparison study of two P300 speller paradigms f.pdf"/>
+        <dc:title>PubMed Central Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825150/pdf/11571_2013_Article_9253.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-16 03:12:32</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_37">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed Central Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825150/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2023-07-16 03:12:28</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://www.revistas.unal.edu.co/index.php/dyna/article/view/53493">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2346-2183,%200012-7353"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Damaševičius</foaf:surname>
+                        <foaf:givenName>Robertas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vasiljevas</foaf:surname>
+                        <foaf:givenName>Mindaugas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Šumskas</foaf:surname>
+                        <foaf:givenName>Tomas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_404"/>
+        <dc:subject>importante</dc:subject>
+        <dc:title>Development of a concept-based EMG-based speller</dc:title>
+        <dcterms:abstract>Physiological computing is a paradigm of computing that treats users’ physiological data as input during computing tasks in an Ambient Assisted Living (AAL) environment. By monitoring, analyzing and responding to such inputs, Physiological Computing Systems (PCS) are able to respond to the users’ cognitive, emotional and physical states. A specific case of PCS is Neural Computer Interface (NCI), which uses electrical signals governing users’ muscular activity (EMG data) to establish a direct communication pathway between the user and a computer. We present taxonomy of speller application parameters, propose a model of PCS, and describe the development of the EMG-based speller as a benchmark application. We analyze and develop an EMG-based speller application with a traditional letter-based as well as visual concept-based interface. Finally, we evaluate the performance and usability of the developed speller using empirical (accuracy, information transfer speed, input speed) metrics.</dcterms:abstract>
+        <dc:date>2015-10-20</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://www.revistas.unal.edu.co/index.php/dyna/article/view/53493</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-02 15:18:19</dcterms:dateSubmitted>
+        <bib:pages>170-179</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2346-2183,%200012-7353">
+        <prism:volume>82</prism:volume>
+        <dc:title>DYNA</dc:title>
+        <dc:identifier>DOI 10.15446/dyna.v82n193.53493</dc:identifier>
+        <prism:number>193</prism:number>
+        <dcterms:alternative>DYNA</dcterms:alternative>
+        <dc:identifier>ISSN 2346-2183, 0012-7353</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_404">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/404/Damaševičius et al. - 2015 - Development of a concept-based EMG-based speller.pdf"/>
+        <dc:title>Damaševičius et al. - 2015 - Development of a concept-based EMG-based speller.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.redalyc.org/pdf/496/49642141022.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-02 15:18:16</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://seer.ufrgs.br/index.php/InfEducTeoriaPratica/article/view/57173">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1982-1654"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Giaconi</foaf:surname>
+                        <foaf:givenName>Catia</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Carbonari</foaf:surname>
+                        <foaf:givenName>Michela</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_407"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Ambient Assisted Living</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Fases Evolutivas</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Pessoa com Deficiência</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Qualidade de Vida</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Tecnologias Assistivas</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Qualidade de Vida e Ambient Assisted Living: modelos de inclusão para adultos com deficiência</dc:title>
+        <dcterms:abstract>O passar do tempo impõe vários desafios com relação aos cuidados necessários aos adultos com deficiência. Pensemos nas diversas fases de transição ao longo da vida, que podem marcar o futuro da pessoa com deficiência: a finalização do período escolar, a inserção em novos ambientes sociais e de trabalho, mudança de moradia, ou, a própria permanência no contexto familiar após a escola. Seja qual for a possibilidade, nem sempre é consonante com as necessidades das pessoas envolvidas. Para que essas mudanças possam ser melhor vivenciadas pela pessoa com deficiência e por sua família, podemos contar com pesquisas e experimentos com tecnologias assistivas. Essas experiências têm possibilitado autonomia e a convivência em diferentes ambientes sociais. Essas práticas não enfatizam somente a aplicação de tecnologia mas, acima de tudo, a reflexão e busca contínuas de Qualidade de Vida (QdV). Esse artigo traz reflexões sobre percursos e ações, em projetos italianos e europeus que buscam associar tecnologias com QdV, onde as tecnologias e ambientes de vida assistivos têm papel central, como modelos de inclusão, independência, participação e bem estar.</dcterms:abstract>
+        <dc:date>2016-11-05</dc:date>
+        <z:language>pt</z:language>
+        <z:shortTitle>Qualidade de Vida e Ambient Assisted Living</z:shortTitle>
+        <z:libraryCatalog>seer.ufrgs.br</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://seer.ufrgs.br/index.php/InfEducTeoriaPratica/article/view/57173</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-02 15:18:23</dcterms:dateSubmitted>
+        <dc:rights>Copyright (c) 2016 Informática na educação: teoria &amp; prática</dc:rights>
+        <dc:description>Number: 2</dc:description>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1982-1654">
+        <prism:volume>19</prism:volume>
+        <dc:title>Informática na educação: teoria &amp; prática</dc:title>
+        <dc:identifier>DOI 10.22456/1982-1654.57173</dc:identifier>
+        <prism:number>2</prism:number>
+        <dc:identifier>ISSN 1982-1654</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_407">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/407/Giaconi e Carbonari - 2016 - Qualidade de Vida e Ambient Assisted Living model.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://seer.ufrgs.br/index.php/InfEducTeoriaPratica/article/download/57173/39079</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-02 15:18:24</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.1016/j.intcom.2008.10.011">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0953-5438"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fairclough</foaf:surname>
+                        <foaf:givenName>Stephen H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_410"/>
+        <link:link rdf:resource="#item_409"/>
+        <dc:title>Fundamentals of physiological computing</dc:title>
+        <dcterms:abstract>This review paper is concerned with the development of physiological computing systems that employ real-time measures of psychophysiology to communicate the psychological state of the user to an adaptive system. It is argued that physiological computing has enormous potential to innovate human–computer interaction by extending the communication bandwidth to enable the development of ‘smart’ technology. This paper focuses on six fundamental issues for physiological computing systems through a review and synthesis of existing literature, these are (1) the complexity of the psychophysiological inference, (2) validating the psychophysiological inference, (3) representing the psychological state of the user, (4) designing explicit and implicit system interventions, (5) defining the biocybernetic loop that controls system adaptation, and (6) ethical implications. The paper concludes that physiological computing provides opportunities to innovate HCI but complex methodological/conceptual issues must be fully tackled during the research and development phase if this nascent technology is to achieve its potential.</dcterms:abstract>
+        <dc:date>2009-01-01</dc:date>
+        <z:libraryCatalog>Silverchair</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1016/j.intcom.2008.10.011</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-09 03:58:17</dcterms:dateSubmitted>
+        <bib:pages>133-145</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0953-5438">
+        <prism:volume>21</prism:volume>
+        <dc:title>Interacting with Computers</dc:title>
+        <dc:identifier>DOI 10.1016/j.intcom.2008.10.011</dc:identifier>
+        <prism:number>1-2</prism:number>
+        <dcterms:alternative>Interacting with Computers</dcterms:alternative>
+        <dc:identifier>ISSN 0953-5438</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_410">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/410/Fairclough - 2009 - Fundamentals of physiological computing.pdf"/>
+        <dc:title>Fairclough - 2009 - Fundamentals of physiological computing.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_409">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/409/730299.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://academic.oup.com/iwc/article-abstract/21/1-2/133/730299?redirectedFrom=fulltext</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-09 03:58:29</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://dx.doi.org/10.1088/1741-2560/13/2/026020">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1741-2552"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Lin</foaf:surname>
+                        <foaf:givenName>Ke</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cinetto</foaf:surname>
+                        <foaf:givenName>Andrea</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wang</foaf:surname>
+                        <foaf:givenName>Yijun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chen</foaf:surname>
+                        <foaf:givenName>Xiaogang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gao</foaf:surname>
+                        <foaf:givenName>Shangkai</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gao</foaf:surname>
+                        <foaf:givenName>Xiaorong</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_423"/>
+        <dc:title>An online hybrid BCI system based on SSVEP and EMG</dc:title>
+        <dcterms:abstract>Objective. A hybrid brain-computer interface (BCI) is a device combined with at least one other communication system that takes advantage of both parts to build a link between humans and machines. To increase the number of targets and the information transfer rate (ITR), electromyogram (EMG) and steady-state visual evoked potential (SSVEP) were combined to implement a hybrid BCI. A multi-choice selection method based on EMG was developed to enhance the system performance. Approach. A 60-target hybrid BCI speller was built in this study. A single trial was divided into two stages: a stimulation stage and an output selection stage. In the stimulation stage, SSVEP and EMG were used together. Every stimulus flickered at its given frequency to elicit SSVEP. All of the stimuli were divided equally into four sections with the same frequency set. The frequency of each stimulus in a section was different. SSVEPs were used to discriminate targets in the same section. Different sections were classified using EMG signals from the forearm. Subjects were asked to make different number of fists according to the target section. Canonical Correlation Analysis (CCA) and mean filtering was used to classify SSVEP and EMG separately. In the output selection stage, the top two optimal choices were given. The first choice with the highest probability of an accurate classification was the default output of the system. Subjects were required to make a fist to select the second choice only if the second choice was correct. Main results. The online results obtained from ten subjects showed that the mean accurate classification rate and ITR were 81.0% and 83.6 bits min−1 respectively only using the first choice selection. The ITR of the hybrid system was significantly higher than the ITR of any of the two single modalities (EMG: 30.7 bits min−1, SSVEP: 60.2 bits min−1). After the addition of the second choice selection and the correction task, the accurate classification rate and ITR was enhanced to 85.8% and 90.9 bit min−1. Significance. These results suggest that the hybrid system proposed here is suitable for practical use.</dcterms:abstract>
+        <dc:date>2016-02</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Institute of Physics</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dx.doi.org/10.1088/1741-2560/13/2/026020</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-15 14:06:39</dcterms:dateSubmitted>
+        <dc:description>Publisher: IOP Publishing</dc:description>
+        <bib:pages>026020</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1741-2552">
+        <prism:volume>13</prism:volume>
+        <dc:title>Journal of Neural Engineering</dc:title>
+        <dc:identifier>DOI 10.1088/1741-2560/13/2/026020</dc:identifier>
+        <prism:number>2</prism:number>
+        <dcterms:alternative>J. Neural Eng.</dcterms:alternative>
+        <dc:identifier>ISSN 1741-2552</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_423">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/423/Lin et al. - 2016 - An online hybrid BCI system based on SSVEP and EMG.pdf"/>
+        <dc:title>Lin et al. - 2016 - An online hybrid BCI system based on SSVEP and EMG.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="#item_433">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:identifier>DOI 10.1145/2662253.2662260</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vasiljevas</foaf:surname>
+                        <foaf:givenName>Mindaugas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Turčinas</foaf:surname>
+                        <foaf:givenName>Rūtenis</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Damaševičius</foaf:surname>
+                        <foaf:givenName>Robertas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_434"/>
+        <link:link rdf:resource="#item_435"/>
+        <dc:subject>importante</dc:subject>
+        <dc:title>Development of EMG-Based Speller</dc:title>
+        <dcterms:abstract>Physiological computing is a paradigm of computing that uses physiological data of users as input during computing tasks. By monitoring, analyzing and responding to such inputs, Physiological Computing Systems (PCS) are able to monitor, diagnose and respond to the cognitive, emotional and physical states of users in real time. A specific case of PCS is Neural Computer Interface (NCI), which uses electrical signals governing muscular activity (EMG data) of a user to establish a direct pathway between the user and a computer. In this paper, we analyze and develop a speller application based on the EMG interface. We present taxonomy of speller application parameters, propose a model of PCS, and describe the development of a speller. Finally, we evaluate the performance and usability of the developed speller using empirical (accuracy, information transfer speed, input speed) metrics.</dcterms:abstract>
+        <dc:date>2014-09-10</dc:date>
+        <z:libraryCatalog>ResearchGate</z:libraryCatalog>
+        <bib:pages>1-5</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_434">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/434/Vasiljevas et al. - 2014 - Development of EMG-Based Speller.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Robertas-Damasevicius-2/publication/301397611_Development_of_EMG-Based_Speller/links/5853b36b08ae7d33e01bcbc0/Development-of-EMG-Based-Speller.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-15 14:17:17</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_435">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ResearchGate Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/publication/301397611_Development_of_EMG-Based_Speller</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-15 14:17:17</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.sciencedirect.com/science/article/pii/S095741742200567X">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0957-4174"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadeghi</foaf:surname>
+                        <foaf:givenName>Sahar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Maleki</foaf:surname>
+                        <foaf:givenName>Ali</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_445"/>
+        <link:link rdf:resource="#item_444"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Brain-computer interface (BCI)</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Electromyogram</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electrooculogram</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Hybrid BCI</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Open-access dataset</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Steady-state visual evoked potential</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>A comprehensive benchmark dataset for SSVEP-based hybrid BCI</dc:title>
+        <dcterms:abstract>The use of hybrid brain–computer interface (HBCI) systems have received much attention in recent years. However, there are few published datasets for HBCI systems. This paper provides a benchmark dataset for these systems. The provided dataset consist of data corresponding to three speller systems, including SSVEP-based BCI system and HBCI systems based on SSVEP-EMG and SSVEP-EOG. These spellers have been implemented using electroencephalogram (EEG) and other biosignals, including electromyogram (EMG) and electrooculogram (EOG). The virtual keyboard of spellers was composed of 9 visual flickers with stimulation frequencies ranged from 5.58 Hz to 11.11 Hz. The stimuli presentation was controlled by the psychophysics toolbox of Matlab. We conducted three experiments, using three speller systems under the similar situation. Ten subjects participated in a copy-spelling task experiment. For each system, the data included ten sessions corresponding to 10 times, which the subject spells the determined phrase. These HBCI systems were validated using NASA-TLX workload index and performance evaluation parameters, including the accuracy and the information transfer rate. Results showed that combining two control signals only when signals are derived from one organ of the body, might increase the workload. These datasets can be used as a comprehensive dataset to evaluate the performance of different HBCI systems. They are freely available from Http://maleki.semnan.ac.ir/.</dcterms:abstract>
+        <dc:date>2022-08-15</dc:date>
+        <z:libraryCatalog>ScienceDirect</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.sciencedirect.com/science/article/pii/S095741742200567X</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-15 14:24:14</dcterms:dateSubmitted>
+        <bib:pages>117180</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0957-4174">
+        <prism:volume>200</prism:volume>
+        <dc:title>Expert Systems with Applications</dc:title>
+        <dc:identifier>DOI 10.1016/j.eswa.2022.117180</dc:identifier>
+        <dcterms:alternative>Expert Systems with Applications</dcterms:alternative>
+        <dc:identifier>ISSN 0957-4174</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_445">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/445/Sadeghi e Maleki - 2022 - A comprehensive benchmark dataset for SSVEP-based .pdf"/>
+        <dc:title>Sadeghi e Maleki - 2022 - A comprehensive benchmark dataset for SSVEP-based .pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_444">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/444/S095741742200567X.html"/>
+        <dc:title>ScienceDirect Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www-sciencedirect-com.ez67.periodicos.capes.gov.br/science/article/pii/S095741742200567X?via%3Dihub</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-15 14:24:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_451">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1558-0210"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Zhang</foaf:surname>
+                        <foaf:givenName>Ruoqing</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dong</foaf:surname>
+                        <foaf:givenName>Guoya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Li</foaf:surname>
+                        <foaf:givenName>Meng</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Tang</foaf:surname>
+                        <foaf:givenName>Zhihua</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chen</foaf:surname>
+                        <foaf:givenName>Xiaogang</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cui</foaf:surname>
+                        <foaf:givenName>Hongyan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_452"/>
+        <link:link rdf:resource="#item_453"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Calibration</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Brain-Computer Interfaces</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electromyography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Evoked Potentials, Visual</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Healthy Volunteers</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>A Calibration-Free Hybrid BCI Speller System Based on High-Frequency SSVEP and sEMG</dc:title>
+        <dcterms:abstract>Hybrid brain-computer interface (hBCI) systems that combine steady-state visual evoked potential (SSVEP) and surface electromyography (sEMG) signals have attracted attention of researchers due to the advantage of exhibiting significantly improved system performance. However, almost all existing studies adopt low-frequency SSVEP to build hBCI. It produces much more visual fatigue than high-frequency SSVEP. Therefore, the current study attempts to build a hBCI based on high-frequency SSVEP and sEMG. With these two signals, this study designed and realized a 32-target hBCI speller system. Thirty-two targets were separated from the middle into two groups. Each side contained 16 sets of targets with different high-frequency visual stimuli (i.e., 31-34.75 Hz with an interval of 0.25 Hz). sEMG was utilized to choose the group and SSVEP was adopted to identify intra-group targets. The filter bank canonical correlation analysis (FBCCA) and the root mean square value (RMS) methods were used to identify signals. Therefore, the proposed system allowed users to operate it without system calibration. A total of 12 healthy subjects participated in online experiment, with an average accuracy of 93.52 ± 1.66% and the average information transfer rate (ITR) reached 93.50 ± 3.10 bits/min. Furthermore, 12 participants perfectly completed the free-spelling tasks. These results of the experiments indicated feasibility and practicality of the proposed hybrid BCI speller system.</dcterms:abstract>
+        <dc:date>2023</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <dc:description>PMID: 37624717</dc:description>
+        <bib:pages>3492-3500</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1558-0210">
+        <prism:volume>31</prism:volume>
+        <dc:title>IEEE transactions on neural systems and rehabilitation engineering: a publication of the IEEE Engineering in Medicine and Biology Society</dc:title>
+        <dc:identifier>DOI 10.1109/TNSRE.2023.3308779</dc:identifier>
+        <dcterms:alternative>IEEE Trans Neural Syst Rehabil Eng</dcterms:alternative>
+        <dc:identifier>ISSN 1558-0210</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_452">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/37624717</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:19:26</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_453">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/453/Zhang et al. - 2023 - A Calibration-Free Hybrid BCI Speller System Based.pdf"/>
+        <dc:title>Texto completo</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ieeexplore.ieee.org/ielx7/7333/4359219/10230298.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:19:30</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_459">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Schroeder</foaf:surname>
+                        <foaf:givenName>Andreas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wirsing</foaf:surname>
+                        <foaf:givenName>Martin</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_458"/>
+        <dc:title>Developing Physiological Computing Systems: Challenges and Solutions</dc:title>
+        <dcterms:abstract>Today’s computing systems provide all kinds of media output to the users including pictures, sounds, lights and visual animations; but user input is mostly restricted to narrow, time-consuming input modes such as mouse, touch screen or keyboard, even if the system could sense this information implicitly from the human body. Physiological computing allows one to re-balance this information asymmetry by considering also physiological data of the users as input during on-line processing. Using such inputs, physiological computing systems are becoming able to monitor, diagnose and respond to the cognitive, emotional and physical states of persons in real time.</dcterms:abstract>
+        <dc:date>2012</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_458">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/458/Schroeder e Wirsing - Developing Physiological Computing Systems Challe.pdf"/>
+        <dc:title>Schroeder e Wirsing - Developing Physiological Computing Systems Challe.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pmi.pst.ifi.lmu.de/text_files/0000/0006/se2012.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:27:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:ConferenceProceedings rdf:about="#item_470">
+        <z:itemType>presentation</z:itemType>
+        <z:presenters>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vasiljevas</foaf:surname>
+                        <foaf:givenName>Mindaugas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Martišius</foaf:surname>
+                        <foaf:givenName>Ignas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Turčinas</foaf:surname>
+                        <foaf:givenName>R</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Damaševičius</foaf:surname>
+                        <foaf:givenName>Robertas</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </z:presenters>
+        <link:link rdf:resource="#item_473"/>
+        <link:link rdf:resource="#item_471"/>
+        <link:link rdf:resource="#item_472"/>
+        <dc:title>EMG Speller with Adaptive Stimulus Rate and Dictionary Support</dc:title>
+        <dcterms:abstract>Presentation at conference</dcterms:abstract>
+        <dc:date>2014-09-06</dc:date>
+        <dc:description>DOI: 10.13140/RG.2.2.19882.11204</dc:description>
+    </bib:ConferenceProceedings>
+    <z:Attachment rdf:about="#item_473">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/473/2014F338.pdf"/>
+        <dc:title>2014F338.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_471">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/471/Vasiljevas et al. - 2014 - EMG Speller with Adaptive Stimulus Rate and Dictio.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Robertas-Damasevicius-2/publication/320182989_EMG_Speller_with_Adaptive_Stimulus_Rate_and_Dictionary_Support/links/59d34ffa0f7e9b4fd7ff82ae/EMG-Speller-with-Adaptive-Stimulus-Rate-and-Dictionary-Support.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:46:48</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_472">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ResearchGate Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/publication/320182989_EMG_Speller_with_Adaptive_Stimulus_Rate_and_Dictionary_Support</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:46:49</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.atlantis-press.com/journals/ijcis/25865505">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1875-6883"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Prasad</foaf:surname>
+                        <foaf:givenName>P. M. Shyam</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Swarnkar</foaf:surname>
+                        <foaf:givenName>Radhika</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hashmi</foaf:surname>
+                        <foaf:givenName>Mohammad Farukh</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Keskar</foaf:surname>
+                        <foaf:givenName>Avinash G.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_478"/>
+        <dc:title>Design and Implementation of a Speller based on EMG Signal</dc:title>
+        <dcterms:abstract>A speller is a communication device designed for those suffering from neuromuscular disorders having difficulty to speak. An EMG based design is proposed which uses eye blinks for character selection that offers high accuracy and more comfort to the user. The eye blink signals are feature extracted using Fast Walsh Hadamard Transform (FWHT) and classified...</dcterms:abstract>
+        <dc:date>2017/01/01</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.atlantis-press.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.atlantis-press.com/journals/ijcis/25865505</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:51:37</dcterms:dateSubmitted>
+        <dc:description>Publisher: Atlantis Press</dc:description>
+        <bib:pages>266-276</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1875-6883">
+        <prism:volume>10</prism:volume>
+        <dc:title>International Journal of Computational Intelligence Systems</dc:title>
+        <dc:identifier>DOI 10.2991/ijcis.2017.10.1.18</dc:identifier>
+        <prism:number>1</prism:number>
+        <dc:identifier>ISSN 1875-6883</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_478">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/478/Prasad et al. - 2017 - Design and Implementation of a Speller based on EM.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.atlantis-press.com/article/25865505.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-06-30 04:51:42</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:978-0-19-959550-1">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Oxford University Press</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Michell</foaf:surname>
+                        <foaf:givenName>Andrew W.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_602"/>
+        <link:link rdf:resource="#item_601"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Understanding EMG</dc:title>
+        <dc:date>2013</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pt.singlelogin.re/book/2729263/e38a3d/understanding-emg.html</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-07-20 15:47:18</dcterms:dateSubmitted>
+        <dc:identifier>ISBN 978-0-19-959550-1</dc:identifier>
+        <prism:edition>1</prism:edition>
+        <z:numPages>286</z:numPages>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_602">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/602/Understanding EMG  Andrew Michell  download on Z.pdf"/>
+        <dc:title>Understanding EMG  Andrew Michell  download on Z.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_601">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/601/understanding-emg.html"/>
+        <dc:title>Understanding EMG | Andrew Michell | download on Z-Library</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://pt.singlelogin.re/book/2729263/e38a3d/understanding-emg.html</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-07-20 15:47:24</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:978-0-7817-7817-6">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+               <foaf:name>Wolters Kluwer Health</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bear</foaf:surname>
+                        <foaf:givenName>F. Mark</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Connors</foaf:surname>
+                        <foaf:givenName>W. Barry</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Paradiso</foaf:surname>
+                        <foaf:givenName>A. Michael</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_604"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Neuroscience: exploring the brain</dc:title>
+        <dc:date>2016</dc:date>
+        <z:shortTitle>Neuroscience</z:shortTitle>
+        <dc:identifier>ISBN 978-0-7817-7817-6</dc:identifier>
+        <prism:edition>Fourth edition</prism:edition>
+        <z:numPages>1019</z:numPages>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_604">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/604/_.pdf"/>
+        <dc:title>_.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:0%207506%201183%209">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Oxford</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+                <foaf:name>Butterworth Heinemann</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Binnie</foaf:surname>
+                        <foaf:givenName>Colin D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cooper</foaf:surname>
+                        <foaf:givenName>Ray</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fowler</foaf:surname>
+                        <foaf:givenName>Clare J</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mauguière</foaf:surname>
+                        <foaf:givenName>François</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Prior</foaf:surname>
+                        <foaf:givenName>Pamela F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_608"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Clinical Neurophysiology: EMG, Nerve Conduction and Evoked Potentials</dc:title>
+        <dc:date>1995</dc:date>
+        <z:shortTitle>Clinical Neurophysiology</z:shortTitle>
+        <dc:identifier>ISBN 0 7506 1183 9</dc:identifier>
+        <prism:edition>1</prism:edition>
+        <z:numPages>575</z:numPages>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_608">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/608/_.pdf"/>
+        <dc:title>_.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.1518/001872007X249875">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0018-7208"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wilson</foaf:surname>
+                        <foaf:givenName>Glenn F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Russell</foaf:surname>
+                        <foaf:givenName>Christopher A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Performance Enhancement in an Uninhabited Air Vehicle Task Using Psychophysiologically Determined Adaptive Aiding</dc:title>
+        <dcterms:abstract>Objective: We show that psychophysiologically driven real-time adaptive aiding significantly enhances performance in a complex aviation task. Afurther goal was to assess the importance of individual operator capabilities when providing adaptive aiding. Background: Psychophysiological measures are useful for monitoring cognitive workload in laboratory and real-world settings. They can be recorded without intruding into task performance and can be analyzed in real time, making them candidates for providing operator functional state estimates. These estimates could be used to determine if and when system intervention should be provided to assist the operator to improve system performance.  Methods: Adaptive automation was implemented while operators performed an uninhabited aerial vehicle task. Psychophysiological data were collected and an artificial neural network was used to detect periods of high and low mental workload in real time. The high-difficulty task levels used to initiate the adaptive automation were determined separately for each operator, and a group-derived mean difficulty level was also used. Results: Psychophysiologically determined aiding significantly improved performance when compared with the no-aiding conditions. Improvement was greater when adaptive aiding was provided based on individualized criteria rather than on group-derived criteria. The improvements were significantly greater than when the aiding was randomly provided. Conclusion: These results show that psychophysiologically determined operator functional state assessment in real time led to performance improvement when included in closed loop adaptive automation with a complex task. Application: Potential future applications of this research include enhanced workstations using adaptive aiding that would be driven by operator functional state.</dcterms:abstract>
+        <dc:date>2007-12-01</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>SAGE Journals</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1518/001872007X249875</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-24 04:22:57</dcterms:dateSubmitted>
+        <dc:description>Publisher: SAGE Publications Inc</dc:description>
+        <bib:pages>1005-1018</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0018-7208">
+        <prism:volume>49</prism:volume>
+        <dc:title>Human Factors</dc:title>
+        <dc:identifier>DOI 10.1518/001872007X249875</dc:identifier>
+        <prism:number>6</prism:number>
+        <dcterms:alternative>Hum Factors</dcterms:alternative>
+        <dc:identifier>ISSN 0018-7208</dc:identifier>
+    </bib:Journal>
+    <rdf:Description rdf:about="urn:isbn:978-1-58113-882-5">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dcterms:isPartOf>
+                   <bib:Series><dc:title>ACE '04</dc:title></bib:Series>
+                </dcterms:isPartOf>
+                <dc:identifier>ISBN 978-1-58113-882-5</dc:identifier>
+                <dc:title>Proceedings of the 2004 ACM SIGCHI International Conference on Advances in computer entertainment technology</dc:title>
+                <dc:identifier>DOI 10.1145/1067343.1067372</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>New York, NY, USA</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+                <foaf:name>Association for Computing Machinery</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gilleade</foaf:surname>
+                        <foaf:givenName>Kiel M</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Dix</foaf:surname>
+                        <foaf:givenName>Alan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_614"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Using frustration in the design of adaptive videogames</dc:title>
+        <dcterms:abstract>In efforts to attract a wider audience, videogames are beginning to incorporate adaptive gameplay mechanics. Unlike the more traditional videogame, adaptive games can cater the gaming experience to the individual user and not just a particular group of users as with the former. Affective videogames, games that respond to the user's emotional state, may hold the key to creating such gameplay mechanics. In this paper we discus how the emotion frustration may be used in the design of adaptive videogames and the ongoing research into its detection and measurement.</dcterms:abstract>
+        <dc:date>Setembro 2, 2004</dc:date>
+        <z:libraryCatalog>ACM Digital Library</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.1145/1067343.1067372</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-23</dcterms:dateSubmitted>
+        <bib:pages>228–232</bib:pages>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_614">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/614/Gilleade e Dix - 2004 - Using frustration in the design of adaptive videog.pdf"/>
+        <dc:title>Texto completo</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://eprints.lancs.ac.uk/id/eprint/12452/1/p228-gilleade.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-24 04:30:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.mdpi.com/2075-1702/11/5/536">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2075-1702"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Savur</foaf:surname>
+                        <foaf:givenName>Celal</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sahin</foaf:surname>
+                        <foaf:givenName>Ferat</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_626"/>
+        <dc:subject>manual</dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>data collection methods</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>data labeling</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>human–robot collaboration</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>physiological computing</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Survey on Physiological Computing in Human–Robot Collaboration</dc:title>
+        <dcterms:abstract>Human–robot collaboration has emerged as a prominent research topic in recent years. To enhance collaboration and ensure safety between humans and robots, researchers employ a variety of methods. One such method is physiological computing, which aims to estimate a human’s psycho-physiological state by measuring various physiological signals such as galvanic skin response (GSR), electrocardiograph (ECG), heart rate variability (HRV), and electroencephalogram (EEG). This information is then used to provide feedback to the robot. In this paper, we present the latest state-of-the-art methods in physiological computing for human–robot collaboration. Our goal is to provide a comprehensive guide for new researchers to understand the commonly used physiological signals, data collection methods, and data labeling techniques. Additionally, we have categorized and tabulated relevant research to further aid in understanding this area of study.</dcterms:abstract>
+        <dc:date>2023/5</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.mdpi.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.mdpi.com/2075-1702/11/5/536</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 03:55:41</dcterms:dateSubmitted>
+        <dc:rights>http://creativecommons.org/licenses/by/3.0/</dc:rights>
+        <dc:description>Number: 5
+Publisher: Multidisciplinary Digital Publishing Institute</dc:description>
+        <bib:pages>536</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2075-1702">
+        <prism:volume>11</prism:volume>
+        <dc:title>Machines</dc:title>
+        <dc:identifier>DOI 10.3390/machines11050536</dc:identifier>
+        <prism:number>5</prism:number>
+        <dc:identifier>ISSN 2075-1702</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_626">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/626/Savur e Sahin - 2023 - Survey on Physiological Computing in Human–Robot C.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.mdpi.com/2075-1702/11/5/536/pdf?version=1683632995</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 03:55:44</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <rdf:Description rdf:about="#item_627">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+               <dc:identifier>DOI 10.1109/ROMAN.2006.314431</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Liu</foaf:surname>
+                        <foaf:givenName>Changchun</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rani</foaf:surname>
+                        <foaf:givenName>Pramila</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sarkar</foaf:surname>
+                        <foaf:givenName>Nilanjan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_628"/>
+        <link:link rdf:resource="#item_629"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Human-Robot Interaction Using Affective Cues</dc:title>
+        <dcterms:abstract>This paper presents a closed loop human-robot interaction framework where a robot can infer the implicit affective cues of the human and respond to them appropriately. Affective cues are inferred by the robot in realtime using psychophysiological analysis where the physiological signals are measured through wearable biofeedback sensors. A robot-based basketball game is designed where a robotic &quot;coach&quot; monitors the participant's anxiety to alter the difficulty level of the game in a real-time closed loop manner according to each participant's performance and anxiety. The results are compared with situations when anxiety is not monitored and the game is adapted only according to the performance. Results show that monitoring and responding to affective cues led to higher performance improvement of the majority of the participants under lower anxiety</dcterms:abstract>
+        <dc:date>2006-10-08</dc:date>
+        <z:libraryCatalog>ResearchGate</z:libraryCatalog>
+        <bib:pages>285-290</bib:pages>
+        <bib:presentedAt>
+            <bib:Conference>
+                <dc:title>Proceedings - IEEE International Workshop on Robot and Human Interactive Communication</dc:title>
+            </bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_628">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/628/Liu et al. - 2006 - Human-Robot Interaction Using Affective Cues.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Changchun-Liu/publication/224058189_Human-Robot_Interaction_Using_Affective_Cues/links/55e7017008ae21d099c13c35/Human-Robot-Interaction-Using-Affective-Cues.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 04:00:12</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_629">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ResearchGate Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/publication/224058189_Human-Robot_Interaction_Using_Affective_Cues</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 04:00:12</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+    </z:Attachment>
+    <rdf:Description rdf:about="https://research.monash.edu/en/publications/anxiety-detection-during-human-robot-interaction">
+        <z:itemType>conferencePaper</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:title>2005 IEEE/RSJ International Conference on Intelligent Robots and Systems, IROS</dc:title>
+                <dc:identifier>DOI 10.1109/IROS.2005.1545012</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <dc:publisher>
+            <foaf:Organization>
+                <foaf:name>IEEE, Institute of Electrical and Electronics Engineers</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kulic</foaf:surname>
+                        <foaf:givenName>Dana</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Croft</foaf:surname>
+                        <foaf:givenName>Elizabeth</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_632"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Anxiety detection during human-robot interaction</dc:title>
+        <dc:date>2005/12/01</dc:date>
+        <z:language>English</z:language>
+        <z:libraryCatalog>research.monash.edu</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://research.monash.edu/en/publications/anxiety-detection-during-human-robot-interaction</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 04:08:37</dcterms:dateSubmitted>
+        <bib:pages>389-394</bib:pages>
+        <bib:presentedAt>
+            <bib:Conference>
+                <dc:title>IEEE/RSJ International Conference on Intelligent Robots and Systems 2005</dc:title>
+            </bib:Conference>
+        </bib:presentedAt>
+    </rdf:Description>
+    <z:Attachment rdf:about="#item_632">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/632/anxiety-detection-during-human-robot-interaction.html"/>
+        <dc:title>Snapshot</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://research.monash.edu/en/publications/anxiety-detection-during-human-robot-interaction</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-25 04:08:45</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_637">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <prism:volume>39</prism:volume>
+                <dc:title>Journal of rehabilitation research and development</dc:title>
+                <dcterms:alternative>Journal of rehabilitation research and development</dcterms:alternative>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vanderheiden</foaf:surname>
+                        <foaf:givenName>Gregg</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_638"/>
+        <link:link rdf:resource="#item_639"/>
+        <dc:title>A journey through early augmentative communication and computer access</dc:title>
+        <dc:date>2003-01-01</dc:date>
+        <z:libraryCatalog>ResearchGate</z:libraryCatalog>
+        <bib:pages>39-54</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_638">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/638/Vanderheiden - 2003 - A journey through early augmentative communication.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/profile/Gregg-Vanderheiden/publication/6196605_A_journey_through_early_augmentative_communication_and_computer_access/links/004635340f4ecd6f75000000/A-journey-through-early-augmentative-communication-and-computer-access.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-27 04:11:00</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_639">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>ResearchGate Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.researchgate.net/publication/6196605_A_journey_through_early_augmentative_communication_and_computer_access</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-27 04:11:00</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+    </z:Attachment>
+    <bib:Article rdf:about="https://biomedical-engineering-online-biomedcentral-com.ez67.periodicos.capes.gov.br/articles/10.1186/1475-925X-10-31">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1475-925X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pinheiro</foaf:surname>
+                        <foaf:givenName>Carlos G.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Naves</foaf:surname>
+                        <foaf:givenName>Eduardo LM</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pino</foaf:surname>
+                        <foaf:givenName>Pierre</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Losson</foaf:surname>
+                        <foaf:givenName>Etienne</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Andrade</foaf:surname>
+                        <foaf:givenName>Adriano O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bourhis</foaf:surname>
+                        <foaf:givenName>Guy</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_642"/>
+        <dc:subject>novo string search</dc:subject>
+        <dc:title>Alternative communication systems for people with severe motor disabilities: a survey</dc:title>
+        <dcterms:abstract>We have now sufficient evidence that using electrical biosignals in the field of Alternative and Augmented Communication is feasible. Additionally, they are particularly suitable in the case of people with severe motor impairment, e.g. people with high-level spinal cord injury or with locked-up syndrome. Developing solutions for them implies that we find ways to use sensors that fit the user's needs and limitations, which in turn impacts the specifications of the system translating the user's intentions into commands. After devising solutions for a given user or profile, the system should be evaluated with an appropriate method, allowing a comparison with other solutions. This paper submits a review of the way three bioelectrical signals - electromyographic, electrooculographic and electroencephalographic - have been utilised in alternative communication with patients suffering severe motor restrictions. It also offers a comparative study of the various methods applied to measure the performance of AAC systems.</dcterms:abstract>
+        <dc:date>2011/12</dc:date>
+        <z:language>en</z:language>
+        <z:shortTitle>Alternative communication systems for people with severe motor disabilities</z:shortTitle>
+        <z:libraryCatalog>biomedical-engineering-online-biomedcentral-com.ez67.periodicos.capes.gov.br</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://biomedical-engineering-online-biomedcentral-com.ez67.periodicos.capes.gov.br/articles/10.1186/1475-925X-10-31</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:04:49</dcterms:dateSubmitted>
+        <dc:rights>2011 Pinheiro et al; licensee BioMed Central Ltd.</dc:rights>
+        <dc:description>Number: 1
+Publisher: BioMed Central</dc:description>
+        <bib:pages>1-28</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1475-925X">
+        <prism:volume>10</prism:volume>
+        <dc:title>BioMedical Engineering OnLine</dc:title>
+        <dc:identifier>DOI 10.1186/1475-925X-10-31</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>BioMed Eng OnLine</dcterms:alternative>
+        <dc:identifier>ISSN 1475-925X</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_642">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/642/Pinheiro et al. - 2011 - Alternative communication systems for people with .pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://biomedical-engineering-online-biomedcentral-com.ez67.periodicos.capes.gov.br/counter/pdf/10.1186/1475-925X-10-31</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:04:57</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ieeexplore-ieee-org.ez67.periodicos.capes.gov.br/document/8616031">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2577-1655"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rezeika</foaf:surname>
+                        <foaf:givenName>Aya</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Benda</foaf:surname>
+                        <foaf:givenName>Mihaly</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stawicki</foaf:surname>
+                        <foaf:givenName>Piotr</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Gembler</foaf:surname>
+                        <foaf:givenName>Felix</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Saboor</foaf:surname>
+                        <foaf:givenName>Abdul</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Volosyak</foaf:surname>
+                        <foaf:givenName>Ivan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_645"/>
+        <dc:subject>novo string search</dc:subject>
+        <dc:title>Surface Electromyographic Control of a Three-Steps Speller Interface</dc:title>
+        <dc:date>2018</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ieeexplore-ieee-org.ez67.periodicos.capes.gov.br/document/8616031</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:05:21</dcterms:dateSubmitted>
+        <bib:pages>147-152</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2577-1655">
+        <dc:title>2018 IEEE International Conference on Systems, Man, and Cybernetics</dc:title>
+        <dc:identifier>DOI 10.1109/SMC.2018.00036</dc:identifier>
+        <dc:identifier>ISSN 2577-1655</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_645">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/645/Surface_Electromyographic_Control_of_a_Three-Steps_Speller_Interface.pdf"/>
+        <dc:title>Surface_Electromyographic_Control_of_a_Three-Steps_Speller_Interface.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.3109/07434618.2016.1170205">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0743-4618"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cler</foaf:surname>
+                        <foaf:givenName>Gabriel J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Nieto-Castañón</foaf:surname>
+                        <foaf:givenName>Alfonso</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Guenther</foaf:surname>
+                        <foaf:givenName>Frank H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fager</foaf:surname>
+                        <foaf:givenName>Susan K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Stepp</foaf:surname>
+                        <foaf:givenName>Cara E.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_647"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Guillain-Barré syndrome</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>phonemic interface</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Surface electromyography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>training</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>novo string search</dc:subject>
+        <dc:title>Surface electromyographic control of a novel phonemic interface for speech synthesis</dc:title>
+        <dcterms:abstract>Many individuals with minimal movement capabilities use AAC to communicate. These individuals require both an interface with which to construct a message (e.g., a grid of letters) and an input modality with which to select targets. This study evaluated the interaction of two such systems: (a) an input modality using surface electromyography (sEMG) of spared facial musculature, and (b) an onscreen interface from which users select phonemic targets. These systems were evaluated in two experiments: (a) participants without motor impairments used the systems during a series of eight training sessions, and (b) one individual who uses AAC used the systems for two sessions. Both the phonemic interface and the electromyographic cursor show promise for future AAC applications.</dcterms:abstract>
+        <dc:date>2016-04-02</dc:date>
+        <z:libraryCatalog>Taylor and Francis+NEJM</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://doi.org/10.3109/07434618.2016.1170205</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:06:46</dcterms:dateSubmitted>
+        <dc:description>Publisher: Taylor &amp; Francis
+_eprint: https://doi.org/10.3109/07434618.2016.1170205
+PMID: 27141992</dc:description>
+        <bib:pages>120-130</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0743-4618">
+        <prism:volume>32</prism:volume>
+        <dc:title>Augmentative and Alternative Communication</dc:title>
+        <dc:identifier>DOI 10.3109/07434618.2016.1170205</dc:identifier>
+        <prism:number>2</prism:number>
+        <dc:identifier>ISSN 0743-4618</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_647">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/647/Cler et al. - 2016 - Surface electromyographic control of a novel phone.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.tandfonline.com/doi/pdf/10.3109/07434618.2016.1170205</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:06:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.mdpi.com/2414-4088/6/8/67">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2414-4088"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mitchell</foaf:surname>
+                        <foaf:givenName>Claire L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Cler</foaf:surname>
+                        <foaf:givenName>Gabriel J.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fager</foaf:surname>
+                        <foaf:givenName>Susan K.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Contessa</foaf:surname>
+                        <foaf:givenName>Paola</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Roy</foaf:surname>
+                        <foaf:givenName>Serge H.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>De Luca</foaf:surname>
+                        <foaf:givenName>Gianluca</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Kline</foaf:surname>
+                        <foaf:givenName>Joshua C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Vojtech</foaf:surname>
+                        <foaf:givenName>Jennifer M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_649"/>
+        <dc:subject>novo string search</dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>ability-based design</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>acceleration</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>alternative input device</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>assistive technology</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>hands-free mouse</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>human–computer interaction</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>keyboard replacement</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>surface electromyography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Ability-Based Methods for Personalized Keyboard Generation</dc:title>
+        <dcterms:abstract>This study introduces an ability-based method for personalized keyboard generation, wherein an individual’s own movement and human–computer interaction data are used to automatically compute a personalized virtual keyboard layout. Our approach integrates a multidirectional point-select task to characterize cursor control over time, distance, and direction. The characterization is automatically employed to develop a computationally efficient keyboard layout that prioritizes each user’s movement abilities through capturing directional constraints and preferences. We evaluated our approach in a study involving 16 participants using inertial sensing and facial electromyography as an access method, resulting in significantly increased communication rates using the personalized keyboard (52.0 bits/min) when compared to a generically optimized keyboard (47.9 bits/min). Our results demonstrate the ability to effectively characterize an individual’s movement abilities to design a personalized keyboard for improved communication. This work underscores the importance of integrating a user’s motor abilities when designing virtual interfaces.</dcterms:abstract>
+        <dc:date>2022/8</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>www.mdpi.com</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://www.mdpi.com/2414-4088/6/8/67</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:08:44</dcterms:dateSubmitted>
+        <dc:rights>http://creativecommons.org/licenses/by/3.0/</dc:rights>
+        <dc:description>Number: 8
+Publisher: Multidisciplinary Digital Publishing Institute</dc:description>
+        <bib:pages>67</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2414-4088">
+        <prism:volume>6</prism:volume>
+        <dc:title>Multimodal Technologies and Interaction</dc:title>
+        <dc:identifier>DOI 10.3390/mti6080067</dc:identifier>
+        <prism:number>8</prism:number>
+        <dc:identifier>ISSN 2414-4088</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_649">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/649/Mitchell et al. - 2022 - Ability-Based Methods for Personalized Keyboard Ge.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.mdpi.com/2414-4088/6/8/67/pdf?version=1660007512</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-09-30 04:08:46</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_651">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0010-4825"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Borghetti</foaf:surname>
+                        <foaf:givenName>D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Bruni</foaf:surname>
+                        <foaf:givenName>A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fabbrini</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Murri</foaf:surname>
+                        <foaf:givenName>L.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sartucci</foaf:surname>
+                        <foaf:givenName>F.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_652"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Adult</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Middle Aged</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Communication Aids for Disabled</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Disabled Persons</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>User-Computer Interface</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>manual</dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electrooculography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Eye Movements</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>A low-cost interface for control of computer functions by means of eye movements</dc:title>
+        <dcterms:abstract>Human-computer interactions (HCI) have become an important area of research and development in computer science and psychology. Appropriate use of computers could be of primary importance for communication and education of those subjects which could not move, speak, see or hear properly. The aim of our study was to develop a reliable, low-cost and easy-to-use HCI based on electrooculography signal analysis, to allow physically impaired patients to control a computer as assisted communication. Twenty healthy subjects served as volunteers: eye movements were captured by means of four electrodes and a two-channel amplifier. The output signal was then transmitted to an &quot;Analog to Digital&quot; (AD) converter, which digitized the signal of the amplifier at a rate of 500 Hz, before being sent to a laptop. We designed and coded a specific software, which analyzed the input signal to give an interpretation of eye movements. By means of a single ocular movement (up, down, left and right) the subjects were then able to move a cursor over a screen keyboard, passing from one letter to another; a double eye blink was then necessary to select and write the active letter. After a brief training session, all the subjects were able to confidently control the cursor and write words using only ocular movements and blinking. For each subject we presented three series of randomized words: mean time required to enter a single character was about 8.5s, while input errors were very limited (less than 1 per 250 characters). Our results confirm those obtained in previous studies: eye-movement interface can be used to properly control computer functions and to assist communication of movement-impaired patients.</dcterms:abstract>
+        <dc:date>2007-12</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <dc:description>PMID: 17601527</dc:description>
+        <bib:pages>1765-1770</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0010-4825">
+        <prism:volume>37</prism:volume>
+        <dc:title>Computers in Biology and Medicine</dc:title>
+        <dc:identifier>DOI 10.1016/j.compbiomed.2007.05.003</dc:identifier>
+        <prism:number>12</prism:number>
+        <dcterms:alternative>Comput Biol Med</dcterms:alternative>
+        <dc:identifier>ISSN 0010-4825</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_652">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/17601527</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:01:28</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630230/">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1424-8220"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chang</foaf:surname>
+                        <foaf:givenName>Won-Du</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_655"/>
+        <link:link rdf:resource="#item_654"/>
+        <dc:subject>manual</dc:subject>
+        <dc:title>Electrooculograms for Human–Computer Interaction: A Review</dc:title>
+        <dcterms:abstract>Eye movements generate electric signals, which a user can employ to control his/her environment and communicate with others. This paper presents a review of previous studies on such electric signals, that is, electrooculograms (EOGs), from the perspective of human–computer interaction (HCI). EOGs represent one of the easiest means to estimate eye movements by using a low-cost device, and have been often considered and utilized for HCI applications, such as to facilitate typing on a virtual keyboard, moving a mouse, or controlling a wheelchair. The objective of this study is to summarize the experimental procedures of previous studies and provide a guide for researchers interested in this field. In this work the basic characteristics of EOGs, associated measurements, and signal processing and pattern recognition algorithms are briefly reviewed, and various applications reported in the existing literature are listed. It is expected that EOGs will be a useful source of communication in virtual reality environments, and can act as a valuable communication tools for people with amyotrophic lateral sclerosis.</dcterms:abstract>
+        <dc:date>2019-6-14</dc:date>
+        <z:shortTitle>Electrooculograms for Human–Computer Interaction</z:shortTitle>
+        <z:libraryCatalog>PubMed Central</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630230/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:11:42</dcterms:dateSubmitted>
+        <dc:description>PMID: 31207949
+PMCID: PMC6630230</dc:description>
+        <bib:pages>2690</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1424-8220">
+        <prism:volume>19</prism:volume>
+        <dc:title>Sensors (Basel, Switzerland)</dc:title>
+        <dc:identifier>DOI 10.3390/s19122690</dc:identifier>
+        <prism:number>12</prism:number>
+        <dcterms:alternative>Sensors (Basel)</dcterms:alternative>
+        <dc:identifier>ISSN 1424-8220</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_655">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/655/Chang - 2019 - Electrooculograms for Human–Computer Interaction .pdf"/>
+        <dc:title>PubMed Central Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630230/pdf/sensors-19-02690.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:11:47</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_654">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed Central Link</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630230/</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:11:44</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://doi.org/10.3758/BF03201553">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1554-3528"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Young</foaf:surname>
+                        <foaf:givenName>Laurence R.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sheena</foaf:surname>
+                        <foaf:givenName>David</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_657"/>
+        <dc:subject>manual</dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Contact Lens</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Corneal Reflection</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Optokinetic Nystagmus</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pupil Diameter</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Search Coil</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Survey of eye movement recording methods</dc:title>
+        <dcterms:abstract>This paper reviews most of the known techniques for measuring eye movements, explaining their principle of operation and their primary advantages and disadvantages. The five sections of the paper cover the following topics: (1) types of eye movement, (2) characteristics of the eye which lend themselves to measurement and the principal approaches to the measurement of eye movement, (3) practical methods of measurement with especial attention to the new techniques, (4) general considerations guiding a selection of method, and (5) summarizing of the major findings in a concise table.</dcterms:abstract>
+        <dc:date>1975-09-01</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>Springer Link</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://doi.org/10.3758/BF03201553</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:12:24</dcterms:dateSubmitted>
+        <bib:pages>397-429</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1554-3528">
+        <prism:volume>7</prism:volume>
+        <dc:title>Behavior Research Methods &amp; Instrumentation</dc:title>
+        <dc:identifier>DOI 10.3758/BF03201553</dc:identifier>
+        <prism:number>5</prism:number>
+        <dcterms:alternative>Behavior Research Methods &amp; Instrumentation</dcterms:alternative>
+        <dc:identifier>ISSN 1554-3528</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_657">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/657/Young e Sheena - 1975 - Survey of eye movement recording methods.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://link.springer.com/content/pdf/10.3758%2FBF03201553.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-03 04:12:27</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_658">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0748-7711"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Barreto</foaf:surname>
+                        <foaf:givenName>A. B.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Scargle</foaf:surname>
+                        <foaf:givenName>S. D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Adjouadi</foaf:surname>
+                        <foaf:givenName>M.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_659"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electroencephalography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Female</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Male</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>User-Computer Interface</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electromyography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>manual</dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Biofeedback, Psychology</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Equipment Design</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Evaluation Studies as Topic</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Injury Severity Score</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Motor Skills Disorders</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Self-Help Devices</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Sensitivity and Specificity</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Signal Processing, Computer-Assisted</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>A practical EMG-based human-computer interface for users with motor disabilities</dc:title>
+        <dcterms:abstract>In line with the mission of the Assistive Technology Act of 1998 (ATA), this study proposes an integrated assistive real-time system which &quot;affirms that technology is a valuable tool that can be used to improve the lives of people with disabilities.&quot; An assistive technology device is defined by the ATA as &quot;any item, piece of equipment, or product system, whether acquired commercially, modified, or customized, that is used to increase, maintain, or improve the functional capabilities of individuals with disabilities.&quot; The purpose of this study is to design and develop an alternate input device that can be used even by individuals with severe motor disabilities. This real-time system design utilizes electromyographic (EMG) biosignals from cranial muscles and electroencephalographic (EEG) biosignals from the cerebrum's occipital lobe, which are transformed into controls for two-dimensional (2-D) cursor movement, the left-click (Enter) command, and an ON/OFF switch for the cursor-control functions. This HCI system classifies biosignals into &quot;mouse&quot; functions by applying amplitude thresholds and performing power spectral density (PSD) estimations on discrete windows of data. Spectral power summations are aggregated over several frequency bands between 8 and 500 Hz and then compared to produce the correct classification. The result is an affordable DSP-based system that, when combined with an on-screen keyboard, enables the user to fully operate a computer without using any extremities.</dcterms:abstract>
+        <dc:date>2000</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <dc:description>PMID: 10847572</dc:description>
+        <bib:pages>53-63</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0748-7711">
+        <prism:volume>37</prism:volume>
+        <dc:title>Journal of Rehabilitation Research and Development</dc:title>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>J Rehabil Res Dev</dcterms:alternative>
+        <dc:identifier>ISSN 0748-7711</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_659">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/10847572</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-14 04:24:29</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_661">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:1557-170X"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Chin</foaf:surname>
+                        <foaf:givenName>Craig A.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Barreto</foaf:surname>
+                        <foaf:givenName>Armando</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_662"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Humans</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Algorithms</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>User-Computer Interface</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electromyography</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>manual</dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Eye Movements</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Computer Peripherals</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Data Display</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Eye Movement Measurements</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Facial Muscles</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Fixation, Ocular</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Enhanced hybrid electromyogram/Eye Gaze Tracking cursor control system for hands-free computer interaction</dc:title>
+        <dcterms:abstract>This paper outlines the development and initial testing of a new hybrid computer cursor control system based on Eye Gaze Tracking (EGT) and electromyogram (EMG) processing for hands-free control of the computer cursor. The ultimate goal of the system is to provide an efficient computer interaction mechanism for individuals with severe motor disabilities (or specialized operators whose hands are committed to other tasks, such as surgeons, pilots, etc.) The paper emphasizes the enhancements that have been made on different areas of the architecture, with respect to a previous prototype developed by our group, and demonstrates the performance improvement verified for some of the enhancements.</dcterms:abstract>
+        <dc:date>2006</dc:date>
+        <z:language>eng</z:language>
+        <z:libraryCatalog>PubMed</z:libraryCatalog>
+        <dc:description>PMID: 17946102</dc:description>
+        <bib:pages>2296-2299</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:1557-170X">
+        <prism:volume>2006</prism:volume>
+        <dc:title>Conference proceedings: ... Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual Conference</dc:title>
+        <dc:identifier>DOI 10.1109/IEMBS.2006.259595</dc:identifier>
+        <dcterms:alternative>Conf Proc IEEE Eng Med Biol Soc</dcterms:alternative>
+        <dc:identifier>ISSN 1557-170X</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_662">
+        <z:itemType>attachment</z:itemType>
+        <dc:title>PubMed entry</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>http://www.ncbi.nlm.nih.gov/pubmed/17946102</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-14 04:28:23</dcterms:dateSubmitted>
+        <z:linkMode>3</z:linkMode>
+        <link:type>text/html</link:type>
+    </z:Attachment>
+    <bib:Book rdf:about="urn:isbn:978-0-13-515941-5">
+        <z:itemType>book</z:itemType>
+        <dc:publisher>
+            <foaf:Organization>
+                <vcard:adr>
+                    <vcard:Address>
+                       <vcard:locality>Upper Saddle River, N.J</vcard:locality>
+                    </vcard:Address>
+                </vcard:adr>
+                <foaf:name>Pearson Prentice Hall</foaf:name>
+            </foaf:Organization>
+        </dc:publisher>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Keppel</foaf:surname>
+                        <foaf:givenName>Geoffrey</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Wickens</foaf:surname>
+                        <foaf:givenName>Thomas D.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_667"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Factorial experiment designs</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Research</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Social sciences</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Statistical methods</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Design and analysis: a researcher's handbook</dc:title>
+        <dc:date>2004</dc:date>
+        <z:shortTitle>Design and analysis</z:shortTitle>
+        <z:libraryCatalog>Library of Congress ISBN</z:libraryCatalog>
+        <dc:subject>
+           <dcterms:LCC><rdf:value>HA29 .K44 2004</rdf:value></dcterms:LCC>
+        </dc:subject>
+        <dc:identifier>ISBN 978-0-13-515941-5</dc:identifier>
+        <z:numPages>611</z:numPages>
+    </bib:Book>
+    <z:Attachment rdf:about="#item_667">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/667/Keppel e Wickens - 2004 - Design and analysis a researcher's handbook.pdf"/>
+        <dc:title>Keppel e Wickens - 2004 - Design and analysis a researcher's handbook.pdf</dc:title>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://www.imrpress.com/journal/JIN/23/4/10.31083/j.jin2304073">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:0219-6352"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Sadeghi</foaf:surname>
+                        <foaf:givenName>Sahar</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Maleki</foaf:surname>
+                        <foaf:givenName>Ali</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_669"/>
+        <dc:title>A Modified Hybrid Brain-Computer Interface Speller Based on Steady-State Visual Evoked Potentials and Electromyogram</dc:title>
+        <dc:date>2024-4-7</dc:date>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.imrpress.com/journal/JIN/23/4/10.31083/j.jin2304073</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 04:26:34</dcterms:dateSubmitted>
+        <bib:pages>73</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:0219-6352">
+        <prism:volume>23</prism:volume>
+        <dc:title>Journal of Integrative Neuroscience</dc:title>
+        <dc:identifier>DOI 10.31083/j.jin2304073</dc:identifier>
+        <prism:number>4</prism:number>
+        <dcterms:alternative>J. Integr. Neurosci.</dcterms:alternative>
+        <dc:identifier>ISSN 0219-6352</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_669">
+        <z:itemType>attachment</z:itemType>
+        <rdf:resource rdf:resource="files/669/Sadeghi e Maleki - 2024 - A Modified Hybrid Brain-Computer Interface Speller.pdf"/>
+        <dc:title>Texto completo</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.imrpress.com/journal/JIN/23/4/10.31083/j.jin2304073/pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2024-10-25 04:26:41</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://myoware.com/">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website><dc:title>Myoware</dc:title></z:Website>
+        </dcterms:isPartOf>
+        <dc:title>Myoware</dc:title>
+        <dc:date>2025-01-26</dc:date>
+        <z:language>English</z:language>
+        <z:shortTitle>Myoware</z:shortTitle>
+        <dc:identifier>
+           <dcterms:URI><rdf:value>https://myoware.com/</rdf:value></dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2025-01-26</dcterms:dateSubmitted>
+    </bib:Document>
+</rdf:RDF>
